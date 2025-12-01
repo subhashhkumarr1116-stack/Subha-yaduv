@@ -1,0 +1,47 @@
+* {
+    padding: 0px;
+    margin: 0px;
+
+}
+body {
+    background: url(zomato01.jpg);
+    background-size: cover;
+    text-align: center;
+    padding: 20%;
+    font-style: italic;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+
+nav {
+    font-size: large;
+    position: absolute;
+    top: 0;
+    right: 0;
+    background: transparent;
+}
+
+h {
+    font-size: 100px;
+    color: aliceblue;
+    font-style: italic;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+
+h1,
+h2 {
+    color: aliceblue;
+}
+
+h1 {
+    font-size: 50px;
+}
+
+.button {
+    font-size: 30px;
+    background: transparent;
+    color: aliceblue;
+    font-style: normal;
+    box-shadow: none;
+
+}

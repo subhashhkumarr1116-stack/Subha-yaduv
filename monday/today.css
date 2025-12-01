@@ -1,0 +1,32 @@
+*{
+    font-size: xx-large;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-weight: 400;
+    font-weight:bold;
+}
+
+body{
+    background-color: blueviolet;
+}
+
+h1{ 
+    color: red;
+    background-color: black;
+}
+
+.xyz{
+    color: pink;
+}
+#zzz{
+    color: green;
+    background-color: skyblue;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    
+}
+p{
+    color: aquamarine;
+}
+h2,h3{
+    color: coral;
+}
+

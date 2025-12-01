@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1>HTML-Only: Megs Application Form</h1>
+    <br><br>
+    <form>
+        <fieldset>
+            <legend>Account</legend>
+            <label for="Username">*Username</label><br>
+            <input type="text" required>
+            <br><br>
+            <lable for="password">*Password</lable><br>
+            <input type="password"><br>
+            <br>
+           <label for="*Applying as">*Appling as</label><br>
+                <select name="">
+                       <option value="choose one">choose one</option>
+                    <option value="student">student</option>
+                    <option value="working professional">Working Professional</option>
+                </select>
+        </fieldset>
+
+        <fieldset>
+            <legend>Personal Information</legend>
+            <lable for="full name">*Full Name</lable><br>
+            <input type="text" required><br>
+            <br>
+            <lable for="date of birth">*Date of birth</lable><br>
+            <input type="date"><br>
+            <br>
+            <lable for="gender">*Gender</lable><br>
+            <input type="radio" name="gender">
+            <label for="Male">Male</label>
+            <input type="radio" name="gender">
+            <label for="feMale">Female</label>
+            <input type="radio" name="gender">
+            <label for="others">Others</label><br><br>
+
+
+            <label for="govt id (pan formate)">Govt ID (PAN formate)</label><br>
+            <input text="" number="" placeholder="ABCDE1234F">
+
+        </fieldset>
+
+        <fieldset>
+            <legend>Contact & Address</legend>
+            <lable for="email">*Email</lable><br>
+            <input type="text" placeholder="you@example.com"><br>
+            <br>
+            <lable for="phone">*Phone (India)</lable><br>
+            <input type="number" placeholder="+91 9XXXXXXXXX"><br></br>
+            <lable for="portfolio url (HTTPS only)">Portfolio URL (HTTPS only)</lable><br>
+            <input type="text" placeholder="https://example.com"><br></br>
+            <label for="country">*Contry</label><br>
+            <input type="text" placeholder="Start typing..."><br></br>
+            <lable for="state/ut">State/UT (India)</lable><br>
+            <input type="text" placeholder="e.g., Maharashtra"><br></br>
+            <lable for="pin code">PIN Code</lable><br>
+            <input type="number" placeholder="6-digit PIN"><br></br>
+            <lable for="address">*Address</lable><br>
+            <input type="text" placeholder="Flat / House No,Street, Area">
+        </fieldset>
+        <fieldset>
+            <legend>Education & Skills</legend>
+            <label for="highest qualification">*Highest Qualification</label>
+            <br>
+            <select>
+                <option value="select one">Select one</option>
+                <option value="10th">10th</option>
+                <option value="12th">12rh</option>
+                <option value="graduation">Graudation</option>
+            </select>
+            <br><br>
+            <lable>CGPA (0-10)</lable><br>
+            <input type="number" placeholder="e.g., 8.23">
+            <br><br>
+            <label for="Primary skills">*Primary Skills</label><br>
+            <select name="" id="">
+                <option value="pick one">Pick one</option>
+                <option value="HTML">HTML</option>
+                <option value="CSS">CSS</option>
+                <option value="javascript">Javascript</option>
+            </select>
+            <br><br>
+
+            <label for="quick add via datalist">Quick add via datalist</label><br>
+            <input type="text" placeholder="Start typing a skill">
+        </fieldset>
+
+        <fieldset>
+            <legend>Availability & Preferences</legend>
+            <label for="earliest start date">*Earliest Start Date</label><br>
+            <input type="date">
+            <br><br>
+            <label for="preferred interview time">Preferred Interview Time</label><br>
+            <input type="time">
+            <br><br>
+            <label for="time zone">Time Zone</label><br>
+            <select name="" id="">
+                <option value="asia/kolkata">Asia/kolkata(IAT)</option>
+            </select>
+            <br><br>
+            <label for="brand color preference">Brand Colour Reference</label><br>
+            <input type="color">
+            <br><br>
+            <label for="expected ctc (lakhs/year)">Expected CTC (Lakhs/Year</label><br>
+            <input type="range">
+        </fieldset>
+        <fieldset>
+            <legend>Documents</legend>
+            <label for="upload resume">*Upload Resume</label><br>
+            <input type="file" accept pdf>
+            <br><br>
+            <label for="profile photo(JGJ/PNG)">Profile Photo (JPG/PNG)</label><br>
+            <input type="file" accept jpg png>
+        </fieldset>
+
+        <fieldset>
+            <legend>Short Answers</legend>
+            <label for="why should we consider you?">*Why should we consider you?</label><br>
+            <input type="text" placeholder="Write at least 30 characters...">
+            <br><br>
+            <label for="referral code (pattern: ABC-1234)">Referral Code (pattern: ABC-1234)</label><br>
+            <input type="text" placeholder="ABC-1234">
+        </fieldset>
+        <details>
+            <summary>Optional Survey (expand)</summary>
+        </details>
+        <input type="checkbox"> <label for="i confirm all information is correct and i accept the terms">*I accept all
+            information is accurate and I accerp the terms.</label><br>
+        <input type="submit" placeholder="Submit Application">
+        <input type="reset">
+    </form>
+</body>
+
+</html>

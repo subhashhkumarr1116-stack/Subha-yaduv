@@ -1,0 +1,30 @@
+div
+{
+    height: 250px;
+    width: 100vw;
+    background-color: blueviolet;
+    position:sticky;
+    top: 20px;
+
+}
+
+main{
+    height: 400px;
+    color: brown;
+    margin:60px;
+    background-color: blanchedalmond;
+    z-index: -12;
+
+
+}
+
+#main2
+{
+    background-color: aqua;
+    width: 500px;
+    position: relative;
+    top: -400px;
+    z-index: 10;
+}
+
+
